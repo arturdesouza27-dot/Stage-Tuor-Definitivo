@@ -12,7 +12,7 @@ Mod feito por fã para o **STAGE TOUR** (PC, Steam). Menus em português, dentro
 
 ## Como instalar
 1. Feche o jogo.
-2. Baixe o `Stage.Tour.Definitivo.exe` em **Releases** e abra.
+2. Baixe o `STDEFINITIVO.rar` em **Releases**, extraia (WinRAR ou 7-Zip) e abra o `Stage.Tour.Definitivo.exe`.
 3. Clique em **Instalar** e depois em **Jogar**. A primeira abertura demora mais e precisa de internet.
 
 O Windows pode avisar que o programa é desconhecido, porque ele não tem assinatura paga.
